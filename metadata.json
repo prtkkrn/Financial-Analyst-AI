@@ -1,0 +1,5 @@
+{
+  "name": "Financial Statement Analyst AI",
+  "description": "An AI-powered application that analyzes complex financial statements. Users can paste a financial document and ask specific questions to receive insightful, data-driven answers.",
+  "requestFramePermissions": []
+}
